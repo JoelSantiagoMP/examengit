@@ -12,3 +12,6 @@ La cocina mexicana esta compuesta de sabores vibrantes, dulces, picantes, acidos
 1. Horchata
 2. Limonada
 3. Agua de jamaica
+
+## Consejos
+Respeta mucho la cultura y forma tradicional de preparar los alimentos tipicos, los mexicanos son muy estrictos con sus sabores, sirvelo bien emplatado y con una sonrisa amable al cliente.
