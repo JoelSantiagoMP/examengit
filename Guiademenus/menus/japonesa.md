@@ -14,3 +14,6 @@ La cocina japonesa tiene distintivas bebidas tales como:
 - no se
 - no se
 - mi conocimiento no llega tan lejos
+
+## Consejos
+Asegurate de que el producto sea fresco y de calidad, se valora mucho, asegurate siempre de cargar bien tus comidas con sabor umami, les encantará
