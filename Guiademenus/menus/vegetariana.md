@@ -5,3 +5,7 @@ No se comen carnes animales, solo derivados de los mismos, leche, huevos, queso,
 
 ## Platos principales
 - lechugas, supongo
+
+## Bebidas recomendadas
+- agua
+- juguito de mora 
