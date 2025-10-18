@@ -8,3 +8,9 @@ La cocina japonesa tiene distintos platos principales, como por ejemplo:
 - Sushi
 - Ramen
 - Onigiris
+
+## Bebidas recomendadas
+La cocina japonesa tiene distintivas bebidas tales como:
+- no se
+- no se
+- mi conocimiento no llega tan lejos
