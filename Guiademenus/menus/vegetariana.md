@@ -9,3 +9,6 @@ No se comen carnes animales, solo derivados de los mismos, leche, huevos, queso,
 ## Bebidas recomendadas
 - agua
 - juguito de mora 
+
+## Consejos
+Lavar bien la lechuga
