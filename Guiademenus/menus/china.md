@@ -12,3 +12,6 @@ La cocina china es muy variada, consumiendo desde diferentes tipos de pasta o ar
 - cerveza
 - licores caros
 - agua tal vez no se que toman por alla
+
+## Consejos
+Prepara bien todo, usa palillos para comer
