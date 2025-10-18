@@ -7,3 +7,8 @@ La cocina india esta reconocida por sus aromas variados, comidas muy sazonadas y
 - no se
 - no se 
 - no se
+
+## Bebidas recomendadas
+- no se
+- coca cola supongo
+- cerveza de la mala, tal vez
