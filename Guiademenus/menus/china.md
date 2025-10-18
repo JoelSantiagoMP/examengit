@@ -7,3 +7,8 @@ La cocina china es muy variada, consumiendo desde diferentes tipos de pasta o ar
 - no se
 - no se
 - ni idea
+
+## Bebidas recomendadas
+- cerveza
+- licores caros
+- agua tal vez no se que toman por alla
