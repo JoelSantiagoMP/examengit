@@ -8,3 +8,7 @@ La cocina mexicana esta compuesta de sabores vibrantes, dulces, picantes, acidos
 2. Quesadillas
 3. Burritos
 
+## bebidas recomendadas
+1. Horchata
+2. Limonada
+3. Agua de jamaica
