@@ -7,3 +7,8 @@ La cocina italiana es famosa por sus sabores frescos y autenticos, basados en in
 -**Pizza margarita**: Masa fina cubierta con tomate, mozzarella y albahaca.
 -**Pasta carbonara**: Espaguetis en salsa de huevo, queso pecorino, panceta y pimienta.
 -**Risotto al Funghi**: Arroz cremoso con setas.
+
+## Bebidas recomendadas
+- Vino tinto Chianti.
+- Agua con gas.
+- Limoncello como digestivo.
