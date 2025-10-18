@@ -12,3 +12,6 @@ La cocina india esta reconocida por sus aromas variados, comidas muy sazonadas y
 - no se
 - coca cola supongo
 - cerveza de la mala, tal vez
+
+## Consejos
+La cocina india debe ser hecha con mucho cuidado con las cantidades de sazon, para no pasarse, usalas con cautela, algunas son muy potentes
