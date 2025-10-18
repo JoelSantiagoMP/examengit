@@ -12,3 +12,7 @@ La cocina italiana es famosa por sus sabores frescos y autenticos, basados en in
 - Vino tinto Chianti.
 - Agua con gas.
 - Limoncello como digestivo.
+
+## Consejos
+- Usa ingredientes frescos para mejores resultados.
+- Acompaña con pan artesanal para una experiencia completa.
